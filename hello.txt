@@ -1,1 +1,2 @@
 h r u
+print ("hello")
